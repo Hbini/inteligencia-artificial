@@ -1,0 +1,51 @@
+module.exports = {
+  enc: "16", tipo: "Avaliação", unidade: "IV", arquivo: "Aula16_Atividade_3_Apresentacoes_IA_FAM_2027",
+  titulo: "Atividade 3: apresentação dos trabalhos finais (4 pontos)",
+  objetivo: "Demonstrar a aplicação consciente, segura e responsável das ferramentas de IA na solução de um problema real.",
+  fontes: [
+    "STANFORD HAI. Artificial Intelligence Index Report 2025. Stanford: Stanford University, 2025.",
+    "GARTNER. Top strategic technology trends for 2025: agentic AI. Out. 2024.",
+    "ABNT. NBR 14724: trabalhos acadêmicos: apresentação. Rio de Janeiro: ABNT, 2024.",
+    "SAMPAIO, R. C.; SABBATINI, M.; LIMONGI, R. Diretrizes para o uso ético e responsável da IA generativa. São Paulo: Intercom, 2024.",
+  ],
+  plano: {
+    objetivos: [
+      "Apresentar a solução de um problema real com uso consciente, seguro e responsável de IA.",
+      "Explicar ferramentas, prompts, erros encontrados, verificações, riscos e declaração de uso de IA.",
+      "Avaliar os trabalhos dos colegas com critérios definidos (avaliação entre pares).",
+      "Refletir sobre as tendências da IA (agentes autônomos e IA multimodal) e realizar a autoavaliação do semestre com base no diário de bordo.",
+    ],
+    conteudo: [
+      "Apresentações de até 5 minutos: problema, ferramentas, prompts, erros e correções, riscos e declaração de uso de IA.",
+      "Critérios de avaliação da Atividade 3 e avaliação entre pares.",
+      "Fechamento do conteúdo: tendências da IA (agentes autônomos e IA multimodal).",
+      "Autoavaliação com base no diário de bordo.",
+    ],
+    metodologia: [
+      "Apresentações orais dos trabalhos finais (aulas 1 a 3), com tempo controlado e perguntas da turma e do professor.",
+      "Avaliação entre pares com ficha de critérios no Google Formulários ou no Classroom.",
+      "Exposição dialogada de fechamento (aula 4) sobre tendências da IA, com apoio dos slides do Encontro 16 e mapa mental do semestre.",
+      "Autoavaliação individual orientada pelo diário de bordo.",
+    ],
+    aps: [
+      "Apresentação da Atividade 3 (4 pontos, obrigatória para todos), com entrega do relatório ABNT e da declaração de uso de IA no Google Classroom.",
+      "Avaliação entre pares das apresentações dos colegas.",
+      "Autoavaliação do semestre no diário de bordo: o que aprendi, como uso a IA hoje e o que mudou.",
+    ],
+    referencias: [3, 5, 12],
+  },
+  slides: [
+    { t: "cover", sec: "Abertura", title: "Atividade 3: apresentação dos trabalhos finais", sub: "4 pontos  |  obrigatória para todos os alunos", tag: "Usar a IA, verificar os resultados e responder por eles", fs: 36, n: "Boas-vindas. Organizar a ordem das apresentações e reforçar o tempo de 5 minutos." },
+    { t: "agenda", title: "Roteiro do encontro de hoje", obj: "Apresentar e avaliar os trabalhos finais, mostrando o uso consciente, seguro e responsável da IA em um problema real.", items: ["Regras e ordem das apresentações", "Roteiro de apresentação em 5 minutos", "Critérios de avaliação e avaliação entre pares", "Apresentações", "Tendências da IA: agentes e IA multimodal", "Autoavaliação do semestre", "Mapa mental da disciplina"], split: 4, note: "Aulas 1 a 3: apresentações e avaliação entre pares.  Aula 4: fechamento do conteúdo e autoavaliação." },
+    { t: "rows", sec: "Apresentações", title: "Regras das apresentações", items: [["FaClock", "r", "Até 5 minutos", "o professor avisa com 1 minuto restante; depois, 2 minutos de perguntas"], ["FaFileAlt", "t", "Relatório no Classroom", "entregue antes da apresentação, em ABNT, com a declaração de uso de IA"], ["FaDesktop", "v", "Recursos", "até 5 slides ou demonstração ao vivo da solução"], ["FaUsers", "a", "Duplas", "os dois integrantes apresentam e respondem às perguntas"], ["FaUserCheck", "g", "Avaliação entre pares", "todos avaliam os colegas com a ficha de critérios"]], side: { head: "Atenção", icon: "FaExclamationCircle", color: "r", dark: true, items: ["A Atividade 3 vale 4 pontos e é obrigatória para todos", "Quem faltar deve seguir as regras de segunda chamada da FAM", "Nada de dados pessoais reais na apresentação"] } },
+    { t: "flow", title: "Roteiro sugerido: 5 minutos, 5 partes", steps: [["FaBullseye", "n", "1 min: problema", "qual problema real e por que a IA ajuda"], ["FaTools", "t", "1 min: ferramentas", "quais ferramentas gratuitas e o plano de trabalho"], ["FaKeyboard", "v", "1 min: prompts", "os 2 ou 3 prompts mais importantes e como evoluíram"], ["FaBug", "r", "1 min: erros e riscos", "o que a IA errou, como conferiu e os riscos identificados"], ["FaFlagCheckered", "g", "1 min: resultado", "a solução final, a lição aprendida e a declaração de IA"]], bottom: "A parte mais valorizada é a 4: mostrar onde a IA errou e como você percebeu demonstra domínio, não fraqueza.", n: "Reforçar que mostrar erros da IA é exigido, não penalizado." },
+    { t: "table", title: "Critérios de avaliação da Atividade 3 (4,0 pontos)", head: ["Critério", "O que será observado", "Pontos"], rows: [["Introdução e problema", "problema real, específico e relevante; objetivo claro", "0,5"], ["Ferramentas e método", "ferramentas gratuitas adequadas e plano de trabalho", "0,5"], ["Prompts e iterações", "prompts estruturados e evolução documentada", "0,8"], ["Erros e verificação", "erros da IA identificados, conferidos e corrigidos", "0,8"], ["Riscos e ética", "segurança, LGPD, vieses e supervisão humana", "0,6"], ["Resultado e apresentação", "solução funcional, clareza, tempo e respostas às perguntas", "0,8"], [{ text: "Total", options: { bold: true } }, { text: "declaração de uso de IA obrigatória; relatório em ABNT", options: { italic: true } }, { text: "4,0", options: { bold: true } }]], colW: [3.4, 7.2, 1.5], rowH: 0.55, fs: 17, color: "a", n: "Mesmos critérios apresentados no Encontro 13." },
+    { t: "table", title: "Ficha de avaliação entre pares", intro: "Para cada apresentação, dê notas de 1 (fraco) a 5 (excelente) e comente", head: ["Dupla ou aluno", "Problema claro", "Prompts bem feitos", "Erros e verificação", "Riscos e ética", "Comentário"], rows: [["", "", "", "", "", ""], ["", "", "", "", "", ""], ["", "", "", "", "", ""]], colW: [2.4, 1.6, 1.8, 1.8, 1.6, 2.9], rowH: 0.75, fs: 16, color: "t", note: "Ficha no Classroom (Google Formulários). Serve de referência ao professor; não substitui a nota.", n: "Comentários construtivos: o que funcionou e uma sugestão." },
+    { t: "grid", sec: "Tendências", title: "Para onde a IA está indo: tendências", items: [["FaRobot", "t", "Agentes autônomos", "IAs que planejam e executam tarefas em vários aplicativos (Aulas 3 e 10)"], ["FaPhotoVideo", "v", "IA multimodal", "um mesmo modelo entende e gera texto, imagem, áudio e vídeo"], ["FaBrain", "a", "Modelos de raciocínio", "pensam em etapas antes de responder, com melhor desempenho em lógica e matemática"], ["FaMobileAlt", "n", "IA no dispositivo", "modelos menores rodando no celular, com mais privacidade"], ["FaBalanceScale", "g", "Regulação", "leis como o AI Act e o PL 2.338 exigindo transparência e supervisão"], ["FaUserShield", "r", "Segurança de IA", "defesa contra injeção de prompt, deepfakes e uso malicioso"]], n: "Ligar cada tendência às aulas do semestre: o aluno já tem a base para entender todas elas." },
+    { t: "chart", title: "Em um ano, a IA generativa virou padrão nas organizações", chart: { type: "col", title: "Organizações que usam IA (pesquisa global)", labels: ["Usam IA em ao menos uma área", "Usam IA generativa"], series: [{ name: "2023", values: [55, 33] }, { name: "2024", values: [78, 71] }], colors: ["c", "t"], max: 100 }, points: [["FaArrowUp", "t", "De 33% para 71%", "uso de IA generativa nas empresas em um ano"], ["FaUserTie", "a", "O diferencial", "não é ter acesso à IA, é usá-la bem e com responsabilidade"], ["FaGraduationCap", "v", "Você agora sabe", "estruturar, verificar, proteger e responder pelo resultado"]], note: "Fonte dos dados: Stanford HAI, AI Index Report 2025. Gráfico elaborado pelo professor.", n: "Mesmo gráfico do Encontro 01: fechar o ciclo do semestre mostrando a evolução do aluno." },
+    { t: "steps", sec: "Autoavaliação", title: "Autoavaliação com o diário de bordo", steps: ["Releia o primeiro registro do diário (Encontro 01): como você usava IA no início?", "Escolha o prompt de que mais se orgulha e o erro de IA mais importante que encontrou", "Avalie de 1 a 5: escrita de prompts, verificação, segurança de dados e ética", "Escreva o que mudou na forma como você usa IA no estudo e no trabalho", "Defina 2 compromissos de uso responsável de IA para o próximo semestre"], side: { head: "Entrega", icon: "FaBookMedical", color: "t", text: "Último registro do diário de bordo, entregue no Classroom. Sem nota, mas importante para o seu portfólio e para a melhoria da disciplina." } },
+    { t: "big", kicker: "Uso consciente", icon: "FaBalanceScale", text: "O profissional do futuro sabe usar a IA, verificar seus resultados e responder por eles.", fs: 30, sub: "Obrigado pelo semestre de trabalho. A próxima etapa é a revisão para a N2." },
+    { t: "mindmap", title: "Mapa mental da disciplina: o semestre completo", center: "Inteligência Artificial", branches: [["Fundamentos e LLMs", "n", "Aulas 1 a 3"], ["Busca e otimização", "t", "Aulas 4 e 5"], ["Segurança e LGPD", "r", "Aula 6"], ["Conhecimento e fontes", "v", "Aula 7"], ["Lógica e Prolog", "v", "Aulas 8 e 9"], ["Planejamento", "a", "Aula 10"], ["Bayes e fuzzy", "a", "Aula 11"], ["Aprendizado e ética", "g", "Aula 12"]] },
+    { t: "close", title: "Próximos passos", items: [["FaCheck", "t", "Confira se o relatório da Atividade 3 e a declaração de IA foram entregues"], ["FaBook", "v", "Próximo encontro: revisão para a prova N2 (aulas 1 a 12)"], ["FaBookOpen", "a", "Monte no NotebookLM um caderno com os slides e o material da disciplina"]] },
+  ],
+};

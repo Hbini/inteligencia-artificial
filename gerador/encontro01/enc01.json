@@ -1,0 +1,48 @@
+{
+  "aula": "1",
+  "data": "Conforme calendário FAM 2027",
+  "tema": "Apresentação do professor e da disciplina Inteligência Artificial",
+  "tipo": "Teórica / Prática",
+  "docente": "Prof. Esp. Hernane Bini",
+  "objetivos": [
+    "Conhecer a formação e a trajetória profissional do professor e sua relação com os temas da disciplina.",
+    "Reconhecer, a partir de dados reais (TIC Domicílios 2025 e AI Index 2025), a presença da IA generativa no cotidiano e no mercado de trabalho.",
+    "Compreender a ementa, os objetivos, as competências e a abordagem prática e sem programação da disciplina.",
+    "Entender o sistema de avaliação (Atividades 1, 2 e 3, N2, N3 e AR) e calcular a própria média.",
+    "Conhecer e aceitar as regras de uso responsável de IA na disciplina, incluindo a proteção de dados pessoais (LGPD).",
+    "Preparar o ambiente do semestre: turma no Google Classroom, contas gratuitas nas ferramentas de IA e diário de bordo."
+  ],
+  "conteudo": [
+    "Apresentação do professor: cursos técnicos, graduações, especializações e experiência profissional.",
+    "A IA generativa no Brasil e nas organizações: dados de uso, desigualdade no acesso e impacto no mercado de trabalho.",
+    "Ementa, objetivos e competências da disciplina.",
+    "Abordagem metodológica: ciclo \"você descreve, a IA produz, você testa, você valida\", com o ser humano no controle.",
+    "Estrutura dos encontros (4 aulas de 45 minutos), unidades de ensino e cronograma dos 20 encontros.",
+    "Ferramentas gratuitas do semestre (ChatGPT, Gemini, Claude, NotebookLM, simuladores e Google Classroom).",
+    "Avaliação: N1 (Atividades 1, 2 e 3), N2, N3, cálculo da média e Avaliação de Recuperação.",
+    "Política de uso de IA na disciplina, diário de bordo e padrão ABNT nas entregas.",
+    "Bibliografia básica e mapa mental da disciplina."
+  ],
+  "metodologia": [
+    "Aula expositiva dialogada (aulas 1 e 2, 90 minutos), com apoio da apresentação de slides Encontro 01: apresentação do professor e da disciplina.",
+    "Perguntas dirigidas à turma sobre o uso de IA no dia a dia e discussão dos gráficos e esquemas apresentados.",
+    "Resolução no quadro de um exemplo de cálculo da média e levantamento de dúvidas sobre a avaliação.",
+    "Laboratório guiado (aulas 3 e 4, 90 minutos), com roteiro passo a passo projetado e tempo reservado para dúvidas.",
+    "Dinâmica de apresentação da turma, com registro no quadro das dúvidas, medos e expectativas sobre IA."
+  ],
+  "aps": [
+    "Entrada na turma do Google Classroom com o código informado pelo professor.",
+    "Criação ou verificação das contas gratuitas (ChatGPT, Gemini e Claude), com leitura dos cuidados de privacidade e dos termos de uso.",
+    "Tour pelas ferramentas do semestre: NotebookLM, PathFinding.js, Gandalf e Teachable Machine.",
+    "Criação do diário de bordo de IA no Google Docs e primeiro registro (como o aluno usa IA hoje, para quê e com quais cuidados), entregue no Classroom (sem nota)."
+  ],
+  "referencias": [
+    "RUSSELL, S.; NORVIG, P. Inteligência artificial: uma abordagem moderna. 4. ed. Rio de Janeiro: GEN LTC, 2022.",
+    "COZMAN, F. G.; PLONSKI, G. A.; NERI, H. (org.). Inteligência artificial: avanços e tendências. São Paulo: Instituto de Estudos Avançados, 2021. E-book.",
+    "SAMPAIO, R. C.; SABBATINI, M.; LIMONGI, R. Diretrizes para o uso ético e responsável da inteligência artificial generativa: um guia prático para pesquisadores. São Paulo: Intercom, 2024.",
+    "CETIC.BR. TIC Domicílios 2025. São Paulo: Comitê Gestor da Internet no Brasil, 2025.",
+    "STANFORD HAI. Artificial Intelligence Index Report 2025. Stanford: Stanford University, 2025.",
+    "Material de aula (slides): Encontro 01: apresentação do professor e da disciplina. Prof. Esp. Hernane Bini."
+  ],
+  "situacao": "Ativo"
+}
