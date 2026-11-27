@@ -12,7 +12,7 @@ Material da disciplina Inteligência Artificial (Faculdade de Americana), Prof.�
   - `plano.js` e `gerar_plano_aula.py`: geram o plano de aula no modelo FAM (`modelo.docx`).
   - `img/`: imagens usadas, com créditos no slide final de cada aula.
   - `encontro01/`: gerador do Encontro 01.
-- `docs/`: plano de ensino detalhado por encontro e regras de produção.
+- `docs/`: plano de ensino detalhado por encontro.
 
 ## Encontros
 
